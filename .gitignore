@@ -1,0 +1,32 @@
+# Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Weights
+#*.pth
+*.pt
+*.h5
+pretrained_model/vgg*
+logs/checkpoint/
+
+# Outputs
+prediction/
+heatmaps/
+logs/
+
+# Local Data (Optional - remove if you want to upload these)
+test_images/
+test_video/
+dataset/
+crowd_datasets/SHHA/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Personal Notes
+#note.txt

@@ -1,0 +1,6 @@
+running:
+test.py --threshold 0.5 --images_path ./test_images --weight_path ./best_mae.pth --output_dir ./prediction/images/ --predicts_txt_dir ./prediction/predict_txt.txt --predicts_point_dir ./prediction/new_test
+
+python3 test.py --threshold 0.3 --images_path ./test_images/001.jpg --output_dir ./prediction/single/ --weight_path ./best_mae.pth
+
+python3 video.py --threshold 0.3 --video_path ./test_video/video_1.mp4 --output_dir ./prediction/video_result_1.mp4 --weight_path ./best_mae.pth
